@@ -1,100 +1,63 @@
-# THE WORLD LEDGER — Thursday 3 December 2026
+# THE PRESSWIRE — curation, Thursday 3 December 2026
 
-These are the 56 curated items for Thursday 3 December 2026. Every source is named.
-Source dates: 2-3 December 2026 UTC; figures still developing are re-checked in the image's DATE CHECK footer.
+Every story shown in `entry.png`, with its source. Sources are as the coverage
+reported on 2–3 December 2026 UTC; items reported on other dates are flagged in
+the image's DATE CHECK footer.
 
-## Lead and lead-adjacent
+## Lead cards (01–03)
 
-| Type | Story | Source |
+| No | Story | Figures | Source |
+| --- | --- | --- | --- |
+| 01 | Russian drone and missile strikes kill 24 across Ukraine | 24 killed, 90+ injured; 8 in Kyiv; 6 at Kharkiv bus station; German embassy facade damaged | RTE, BBC, Zelenskyy |
+| 02 | Migrant boat toll climbs off Mauritania | ~395 left Bargny, Senegal; 176 aboard reached Mauritania; 224 missing; 100+ confirmed dead | IOM, BBC, DPA |
+| 03 | Court upholds 5-year term for Kim Keon Hee | 5 years for gifts-for-favours, 9 years in all; martial-law anniversary | Yonhap, Reuters |
+
+## Stat band
+
+24 killed across Ukraine · 224 feared dead off Mauritania · November +2.05C, first
+month over 2C (AP/Copernicus) · Brent $95.53, third day up (Reuters) · Europa Clipper
+flyby 20:14 UTC (NASA/JPL) · Kim Keon Hee 5 years upheld (Yonhap).
+
+## Grid cards (04–12)
+
+| No | Story | Figures | Source |
+| --- | --- | --- | --- |
+| 04 | November first month above 2C | Nov averaged 2.05C over pre-industrial | AP, Copernicus |
+| 05 | Houthi missile downed over Riyadh | debris on an Olaya tower, 4 injured | SPA, Reuters |
+| 06 | Oil rises a third day; Hormuz strike claim | IRGC claims it mined hit tankers, unverified; Brent $95.53 Thu 02:05 GMT | Reuters |
+| 07 | Lower house votes on 850 seats | Rajasthan assembly votes 11:00 IST; 550 to 850 seats, 38% women; needs 169 | Jagran, AP Times |
+| 08 | UN war-crimes report rejects rebuttal | OHCHR: grounds for war crimes by both sides; Israel rejects | OHCHR, AP, Reuters |
+| 09 | Epstein files bill reaches Trump's desk | Senate 419-4, awaits signing; House cleared Wed | AP, CNN |
+| 10 | Kim ends first China visit in 44 years | train home Thu; first state visit since 1982 | KCNA, Yonhap |
+| 11 | Europa Clipper flies by Earth tonight | 3,200 km over Atlantic 20:14 UTC; due at Jupiter 2030 | NASA, JPL |
+| 12 | Nvidia chief faces Senate on China chips | Huang testified Thu 15:00 UTC on China chip exports | Senate Banking, CNBC |
+
+## ALSO ON THE WIRE (16–31)
+
+| No | Story | Source |
 | --- | --- | --- |
-| LEAD | Russian strikes on Kyiv and Kharkiv kill 14 overnight | AP, The Washington Post |
-| LEADREL | Kim ends first Beijing visit since 1982 with ties pledged | AP |
-| LEADREL | Warren Buffett, Oracle of Omaha, dies aged 96 | multiple |
+| 16 | IOM corrects boat count: 176 aboard, 395 left Bargny | Reuters |
+| 17 | Storm floods 20,000+ tents in Gaza; Nasser hospital halted | Save the Children |
+| 18 | Nepal declares 3,915 flood missing dead; 623 foreigners among them | AFP |
+| 19 | Salvadoran troops sent into gang-held Carrefour, Haiti | France 24 |
+| 20 | M5.3 quake shakes Mackay, Queensland | ABC Australia |
+| 21 | Sudan famine 'flashing red': 31m hungry | UN News |
+| 22 | Six dead in Papua arson around independence day | The Sun |
+| 23 | Gukesh must win Game 8, trails 4.5–2.5 | FIDE |
+| 24 | Nvidia top lawyer faces Congress after Huang sworn | Reuters |
+| 25 | Estonia shuts Russia border crossings Thu | Reuters |
+| 26 | Latvia plans tighter Russian border controls, travel stays | Reuters |
+| 27 | Myanmar bus crash: 24 dead, 1 survivor (Dec 1) | Reuters |
+| 28 | West Bank church arson (Dec 1); 'time to heal' | Reuters |
+| 29 | Spain: Feijoo to govern after Nov 29 pact missed | El País |
+| 30 | UK parliament bans smart glasses from Dec 7 | The Sun |
+| 31 | Bangladesh: Hasina defers 16 Dec return to 31 Dec | Reuters |
 
-## KPI strip
+## DATE CHECK (not from Thu 3 Dec)
 
-| Value | Note | Source |
-| --- | --- | --- |
-| 14 | Killed in Kyiv and Kharkiv |  |
-| 224 | Lost at sea, Mauritania coast (171 saved) |  |
-| +320 | Dow Jones, sixth straight winning day |  |
-| 76,000 | ADP private jobs added in November |  |
-| $58K | Bitcoin slips below on Fed hike talk |  |
+- Spain pact missed Nov 29 (El País)
+- Myanmar bus crash Dec 1 (Reuters)
+- West Bank church arson Dec 1 (Reuters)
 
-## World
-
-| Story | Sub | Source |
-| --- | --- | --- |
-| Poland asks NATO to shoot down missiles over its sky | Rubio warns against widening the war | PBS |
-| UN inquiry finds Israel may have committed war crimes in Lebanon | US calls it a step toward accountability | AP |
-| India reserves a third of Parliament seats for women | Bill expands the chamber as it passes | NBC |
-| UAE quits US-led Sudan peace group | Cites lack of consensus as war grinds on | AP |
-| Papua clashes leave 17 dead after protests | Indonesia region tense after anniversary | AP |
-| PNG rejects Bougainville independence bid | Parliament votes down the secession motion | Reuters |
-
-## Business and Markets
-
-| Headline | Sub | Source |
-| --- | --- | --- |
-| Dow ends up 320, longest win streak in a year | Tech still cautious on Nvidia and the Fed | MarketWatch |
-| EU spent 10.3bn euros on Russian Arctic gas ahead of ban | Imports continue despite embargo clock | Euronews |
-| Nvidia subpoenaed by DOJ over AI chip smuggling | General counsel testifies on Capitol Hill | ABC |
-| CoreWeave speeds 4.3bn loan sale as orders top 8bn | AI financing divide deepens | Bloomberg |
-| Lawmakers vote to shut Chinese automakers out of US | Bill targets connected-vehicle software | CNBC |
-| Bitcoin slips below 58,000 on Fed hike talk | 50-basis-point scenario back on the table | CoinDesk |
-
-## Sport
-
-| Headline | Sub | Source |
-| --- | --- | --- |
-| MLB lockout begins; union blasts owners | Head accuses them of trying to break players | CBS |
-| Chiefs-Bills draws 39.1m viewers | Most-watched NFL primetime game since 1990 | NBC |
-| CFP reveals penultimate rankings of 2026 | Championship week shakes the bracket | CFP |
-| Suns trade Jalen Green to Pelicans for Murray | Sources confirm the swap package | ESPN |
-| Chelsea edge Crystal Palace 2-1 in the league | Barcola saves Liverpool against Sunderland | Guardian |
-| Man United in free fall; Pochettino has no answers | Defeat continues the slide | ESPN |
-
-## Tech and Science
-
-| Headline | Sub | Source |
-| --- | --- | --- |
-| NSA demands immediate encryption upgrade | After private warnings from frontier AI labs | Axios |
-| Google unveils Gemini 4 Live with speed boost | Live Translate arrives for Pixel users | Ars Technica |
-| Amazon to spend 2bn on Leo satellite program | Mission Control to rise in Bellevue | KOMO |
-| Uber and Hyundai begin driverless rides in Las Vegas | Robotaxis open to the public | NYT |
-| Gaia charts 2.8 billion stars, largest Milky Way map | New release dwarfs previous surveys | Live Science |
-| Voyager 1 goes silent a full light-day from Earth | Signal now takes a day to arrive | Futurism |
-
-## Culture
-
-| Headline | Sub | Source |
-| --- | --- | --- |
-| Dune 3 first reactions: show-stopping spectacle | Chalamet and Zendaya tipped for Oscars | Variety |
-| GTA VI nears 5bn revenue, cratered the rest of gaming | Rockstar's launch reshapes the industry | Forbes |
-| Pantone names Aqua Splash color of 2027 | Waves of the sea inspire the pick | NPR |
-| Maceo Parker, funk sax legend, dies at 83 | Played with James Brown and Prince | WaPo |
-| Silver tureen sells for nearly 16m, a record | Christie's confirms the auction landmark | NYT |
-| Foo Fighters plot 2027 stadium tour | First dates announced for next summer | Pitchfork |
-
-## In Brief
-
-| Dateline | Story | Source |
-| --- | --- | --- |
-| RUSSIA | Moscow accuses NATO member Albania of aiding Ukraine warship attack | FT |
-| POLAND | Seeks NATO missile shootdowns; Rubio warns on widening war | PBS |
-| MIDEAST | UN inquiry: crimes against humanity in Lebanon | AP |
-| ISRAEL | Bennett rules out Joint List-backed government | ToI |
-| INDIA | Third of Parliament seats reserved for women | NBC |
-| SUDAN | UAE quits US-led peace group over lack of consensus | AP |
-| TURKEY | Erdogan attacks jailed rival over Belgian degree | FT |
-| PAPUA | Clashes after anniversary protests leave 17 dead | AP |
-| PNG | Parliament votes down Bougainville independence | Reuters |
-| ESTONIA | Border closure seen as a new Iron Curtain | WaPo |
-| INDIAN OCEAN | EU naval force boards Russian shadow fleet vessel | NBC |
-| UN | Next secretary-general selection in turmoil | WaPo |
-
-## Map markers
-
-| Markers | Source |
-| --- | --- |
-| Kyiv, Beijing, New Delhi, Tallinn, Port Moresby, Papua, Jerusalem, Ankara, Nouakchott, Panama City, Las Vegas, Omaha | map |
+---
+Curated by THE PRESSWIRE desk; all figures re-checked against named sources on 3 December 2026 UTC.
