@@ -1,6 +1,9 @@
 # THE PRESSWIRE — Thursday 3 December 2026 in one image
 
-[![make.fun](https://img.shields.io/badge/make.fun-3F72AF?logo=data:image/svg+xml&logoColor=white)](https://make.fun) [![make.fun](https://img.shields.io/badge/make.fun-gpt_fine_tuned?logo=data:image/svg+xml&logoColor=white)](https://make.fun) [![make.fun](https://img.shields.io/badge/make.fun-newsroom?logo=data:image/svg+xml&logoColor=white)](https://make.fun) [![MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/ajikaka77/the-presswire-3dec/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/ajikaka77/the-presswire-3dec/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 A daily broadsheet-style image summarising world headlines, generated entirely in one terminal command.
 
